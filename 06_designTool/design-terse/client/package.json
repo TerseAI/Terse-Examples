@@ -1,0 +1,13 @@
+{
+  "name": "client",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "web",
+    "schemas"
+  ],
+  "scripts": {
+    "start": "bun run --filter '*' --elide-lines=0 dev",
+    "db:migrate": "bun run --cwd backend db:migrate"
+  }
+}
